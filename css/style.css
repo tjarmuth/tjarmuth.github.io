@@ -184,7 +184,7 @@ main.container { position: relative; z-index: 1; }
 .shots3 figure { margin: 0; }
 .shots3 img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
 .shots3 figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); }
-.contact-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.contact-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
 .btn-with-icon { display: inline-flex; align-items: center; gap: 10px; }
 .btn-icon { flex: 0 0 auto; width: 20px; height: 20px; }
 
@@ -213,6 +213,7 @@ main.container { position: relative; z-index: 1; }
   .job { grid-template-columns: 1fr; padding: 22px; }
   .thumb { width: 100%; height: 80px; }
   .contact { padding: 32px 24px; }
+  .contact-actions { justify-content: flex-start; }
 }
 
 @media (max-width: 600px) {
